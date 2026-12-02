@@ -1,49 +1,58 @@
-![MetaClean. Gỡ metadata khỏi ảnh, video và âm thanh.](media/metaclean-cover.webp)
+![MetaClean for Windows and macOS. MetaClean cho Windows và macOS.](media/metaclean-cover.webp)
 
-MetaClean giúp bạn kiểm tra và gỡ metadata khỏi file trước khi chia sẻ. Ứng dụng xử lý hàng loạt, giữ file gốc và xuất bản sao đã làm sạch mà không mã hóa lại nội dung.
+**[Tiếng Việt](#tiếng-việt) · [English](#english) · [Tải bản mới nhất / Download latest release](https://github.com/imravenn/MetaClean-Releases/releases/latest)**
 
-## Tải MetaClean
+## Tải xuống / Download
 
-**[Mở bản phát hành mới nhất](https://github.com/imravenn/MetaClean-Releases/releases/latest)** và chọn bộ cài trong mục **Assets**.
+Mở bản phát hành mới nhất và chọn bộ cài trong **Assets**.  
+Open the latest release and choose your installer under **Assets**.
 
-| Máy của bạn | Bộ cài |
+| Máy / Platform | Bộ cài / Installer |
 | --- | --- |
-| Windows 64-bit | File kết thúc bằng `Windows-x64-Setup.exe` |
-| Mac chip Apple M-series | File kết thúc bằng `macOS-arm64.pkg` |
-| Mac Intel | File kết thúc bằng `macOS-x86_64.pkg` |
+| Windows x64 | `*-Windows-x64-Setup.exe` |
+| Mac chip Apple / Apple Silicon | `*-macOS-arm64.pkg` |
+| Mac Intel | `*-macOS-x86_64.pkg` |
 
-Trên macOS, mở ** → About This Mac** để xem máy dùng chip Apple hay Intel.
+Trên Mac, xem loại chip trong ** → About This Mac**.  
+On Mac, check your chip in ** → About This Mac**.
 
-## Giao diện
+## Tiếng Việt
 
-![Giao diện Làm sạch của MetaClean với danh sách file mẫu và chi tiết metadata.](media/metaclean-clean.webp)
+MetaClean giúp bạn kiểm tra và gỡ metadata khỏi ảnh, video và âm thanh. Bạn có thể kéo thả nhiều file, xem kết quả quét và tạo bản sao đã làm sạch mà không mã hóa lại nội dung. File gốc được giữ lại.
 
-Kéo thả ảnh, video hoặc thư mục vào **Làm sạch**. Chọn một file để xem metadata phát hiện được, rồi chọn chế độ xử lý.
+- **Chỉ gỡ dấu AI** gỡ các dấu nguồn gốc được hỗ trợ, như C2PA Content Credentials hoặc IPTC `DigitalSourceType`.
+- **Xoá sạch metadata** gỡ metadata không cần thiết. MetaClean giữ thông tin cần cho hiển thị, như hồ sơ màu ICC và hướng xoay, khi áp dụng được.
+- Vào **Cài đặt → Chung → Kiểm tra cập nhật** để tải bản mới trong ứng dụng.
 
-| Chế độ | Dùng khi |
+Video và âm thanh cần **FFmpeg**. Cài bằng `winget install Gyan.FFmpeg` trên Windows hoặc `brew install ffmpeg` trên macOS. MetaClean xử lý ảnh ngay sau khi cài.
+
+## English
+
+MetaClean inspects and removes metadata from images, video, and audio. Drag in multiple files, review the scan results, and create cleaned copies without re-encoding the content. Your originals stay intact.
+
+- **Remove AI markers only** removes supported provenance markers such as C2PA Content Credentials or IPTC `DigitalSourceType`.
+- **Strip metadata** removes nonessential metadata while keeping information needed for display, such as ICC color profiles and orientation, where applicable.
+- Go to **Settings → General → Check for updates** to download a newer version from the app.
+
+Video and audio require **FFmpeg**. Install it with `winget install Gyan.FFmpeg` on Windows or `brew install ffmpeg` on macOS. Images work immediately after installing MetaClean.
+
+## Định dạng hỗ trợ / Supported formats
+
+| Loại file / Media | Định dạng / Formats |
 | --- | --- |
-| **Chỉ gỡ dấu AI** | Bạn muốn gỡ các dấu nguồn gốc được hỗ trợ, như C2PA Content Credentials hoặc IPTC `DigitalSourceType`, và giữ các metadata khác theo định dạng. |
-| **Xóa sạch metadata** | Bạn muốn gỡ metadata không cần thiết. MetaClean giữ thông tin cần cho hiển thị, như hồ sơ màu ICC và hướng xoay khi áp dụng được. |
+| Ảnh / Images | JPG, JPEG, PNG, WebP |
+| Video | MP4, MOV, M4V |
+| Âm thanh / Audio | MP3, WAV, M4A |
+
+## Giao diện / Screenshots
+
+![Làm sạch file mẫu / Cleaning sample files in MetaClean.](media/metaclean-clean.webp)
 
 <details>
-<summary>Xem Dashboard với dữ liệu mẫu</summary>
+<summary>Xem Dashboard / View Dashboard</summary>
 
-![Dashboard MetaClean hiển thị số file đã xử lý và thống kê metadata.](media/metaclean-dashboard.webp)
+![Thống kê trên dữ liệu mẫu / Dashboard with sample processing statistics.](media/metaclean-dashboard.webp)
 
 </details>
 
-## Định dạng hỗ trợ
-
-| Loại file | Định dạng |
-| --- | --- |
-| Ảnh | JPG, JPEG, PNG, WebP |
-| Video | MP4, MOV, M4V |
-| Âm thanh | MP3, WAV, M4A |
-
-Video và âm thanh cần **FFmpeg**. Nếu máy chưa có, cài bằng `winget install Gyan.FFmpeg` trên Windows hoặc `brew install ffmpeg` trên macOS. Các file ảnh có thể xử lý ngay sau khi cài MetaClean.
-
-## Cập nhật ứng dụng
-
-MetaClean kiểm tra bản mới khi mở. Bạn cũng có thể vào **Cài đặt → Chung → Kiểm tra cập nhật**, rồi bấm **Tải và cài đặt** khi có phiên bản mới.
-
-[Lịch sử phiên bản](https://github.com/imravenn/MetaClean-Releases/releases)
+[Lịch sử phiên bản / Release history](https://github.com/imravenn/MetaClean-Releases/releases)
